@@ -1,0 +1,7 @@
+fastapi
+uvicorn
+pytest
+httpx
+prometheus-client
+opentelemetry-sdk
+opentelemetry-instrumentation-fastapi
